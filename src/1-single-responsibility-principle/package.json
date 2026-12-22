@@ -12,7 +12,7 @@
     "@slidev/cli": "catalog:",
     "@slidev/theme-default": "latest",
     "@slidev/theme-seriph": "latest",
-    "slidev-theme-dracula": "^0.2.0",
+    "slidev-theme-dracula": "^0.2.5",
     "vite": "catalog:",
     "vue": "catalog:"
   }
